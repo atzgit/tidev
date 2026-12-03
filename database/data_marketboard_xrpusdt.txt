@@ -1,6 +1,7 @@
 [
-{"symbolname":"XRP/USDT","lastValue":"0.94620000","valueChange":"0.00540000","valueChangePercent":"-2.18","updatetime_present":"2026/12/02 00:00:00","updatetime_history":"","source_link":"","author":"admin"}
+{"symbolname":"XRP/USDT","lastValue":"0.92750000","valueChange":"-0.02020000","valueChangePercent":"-2.18","updatetime_present":"2026/12/03 00:00:00","updatetime_history":"","source_link":"","author":"admin"}
 {"write":"..."}
+{"updatetime":"2026/12/03","price":"0.92750000","source":"Bi-8368992"}
 {"updatetime":"2026/12/02","price":"0.94620000","source":"Bi-8368992"}
 {"updatetime":"2026/12/01","price":"0.94030000","source":"Bi-8368992"}
 {"updatetime":"2026/11/30","price":"0.93880000","source":"Bi-8368992"}
