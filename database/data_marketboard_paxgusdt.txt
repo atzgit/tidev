@@ -1,6 +1,7 @@
 [
-{"symbolname":"PAXG/USDT","lastValue":"3718.66000000","valueChange":"85.86000000","valueChangePercent":"0.38","updatetime_present":"2026/12/04 00:00:00","updatetime_history":"","source_link":"","author":"admin"}
+{"symbolname":"PAXG/USDT","lastValue":"3767.81000000","valueChange":"46.21000000","valueChangePercent":"0.38","updatetime_present":"2026/12/05 00:00:00","updatetime_history":"","source_link":"","author":"admin"}
 {"write":"..."}
+{"updatetime":"2026/12/05","price":"3767.81000000","source":"Bi-B316B46"}
 {"updatetime":"2026/12/04","price":"3718.66000000","source":"Bi-8368992"}
 {"updatetime":"2026/12/03","price":"3635.65000000","source":"Bi-8368992"}
 {"updatetime":"2026/12/02","price":"3594.37000000","source":"Bi-8368992"}
