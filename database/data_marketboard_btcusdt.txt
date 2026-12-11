@@ -1,6 +1,7 @@
 [
-{"symbolname":"BTC/USDT","lastValue":"46945.79000000","valueChange":"-3273.01000000","valueChangePercent":"3.5","updatetime_present":"2026/12/11 00:00:00","updatetime_history":"","source_link":"","author":"admin"}
+{"symbolname":"BTC/USDT","lastValue":"46854.92000000","valueChange":"-295.07000000","valueChangePercent":"3.5","updatetime_present":"2026/12/12 00:00:00","updatetime_history":"","source_link":"","author":"admin"}
 {"write":"..."}
+{"updatetime":"2026/12/12","price":"46854.92000000","source":"Bi-87A867E"}
 {"updatetime":"2026/12/11","price":"46945.79000000","source":"Bi-8368992"}
 {"updatetime":"2026/12/10","price":"49974.90000000","source":"Bi-4CE6B3A"}
 {"updatetime":"2026/12/09","price":"47402.27000000","source":"Bi-B316B46"}
