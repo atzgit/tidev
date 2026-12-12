@@ -1,6 +1,7 @@
 [
-{"symbolname":"BNB/USDT","lastValue":"447.41000000","valueChange":"4.14000000","valueChangePercent":"1.62","updatetime_present":"2026/12/12 00:00:00","updatetime_history":"","source_link":"","author":"admin"}
+{"symbolname":"BNB/USDT","lastValue":"447.30000000","valueChange":"4.84000000","valueChangePercent":"1.62","updatetime_present":"2026/12/11 00:00:00","updatetime_history":"","source_link":"","author":"admin"}
 {"write":"..."}
+{"updatetime":"2026/12/11","price":"447.30000000","source":"Bi-EF11916"}
 {"updatetime":"2026/12/12","price":"447.41000000","source":"Bi-87A867E"}
 {"updatetime":"2026/12/11","price":"447.15000000","source":"Bi-EF11916"}
 {"updatetime":"2026/12/12","price":"447.13000000","source":"Bi-87A867E"}
