@@ -1,6 +1,7 @@
 [
-{"symbolname":"USD/VND","lastValue":"26000","valueChange":"8","valueChangePercent":"3.5","updatetime_present":"2027/01/01 00:00:00","updatetime_history":"","source_link":"https://finance.yahoo.com/quote/VND%3DX/history?period1=1681800022&period2=1713422422&interval=1mo&filter=history&frequency=1mo&includeAdjustedClose=true","author":"admin"}
+{"symbolname":"USD/VND","lastValue":"25995","valueChange":"8","valueChangePercent":"3.5","updatetime_present":"2026/12/31 00:00:00","updatetime_history":"","source_link":"https://finance.yahoo.com/quote/VND%3DX/history?period1=1681800022&period2=1713422422&interval=1mo&filter=history&frequency=1mo&includeAdjustedClose=true","author":"admin"}
 {"write":"..."}
+{"updatetime":"2026/12/31","price":"25995","source":"USDT-Coingecko-EF11916"}
 {"updatetime":"2027/01/01","price":"26000","source":"USDT-Coingecko-87A867E"}
 {"updatetime":"2026/12/31","price":"25923","source":"USDT-Coingecko-8368992"}
 {"updatetime":"2026/12/30","price":"25939","source":"USDT-Coingecko-4CE6B3A"}
